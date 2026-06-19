@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATHBLITZ - Cálculo Mental</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="sidebar">
+      <h1>MATHBLITZ</h1>
+
+      <p id="rangoLabel" class="rango">RANGO: BRONCE</p>
+      <p id="puntosLabel" class="puntos">PUNTOS: 0</p>
+
+      <label>XP</label>
+      <div class="progress">
+        <div id="xpBar" class="bar xp"></div>
+      </div>
+
+      <label>TIEMPO</label>
+      <div class="progress">
+        <div id="timeBar" class="bar time"></div>
+      </div>
+
+      <input id="nombreInput" type="text" placeholder="Jugador..." />
+
+      <select id="nivelSelect">
+        <option>🟢 Fácil</option>
+        <option>🟡 Medio</option>
+        <option>🔴 Difícil</option>
+        <option>💀 Extremo</option>
+      </select>
+
+      <button id="btnIniciar">INICIAR</button>
+      <button id="btnPausar">DETENER</button>
+    </section>
+
+    <section class="panel">
+      <p id="mensaje" class="mensaje">⚡ PREPARADO PARA JUGAR ⚡</p>
+
+      <div id="operacion" class="operacion">? + ?</div>
+
+      <input
+        id="respuestaInput"
+        type="number"
+        placeholder="✏️ ESCRIBE TU RESPUESTA..."
+        disabled
+      />
+
+      <button id="btnVerificar" disabled>✅ VERIFICAR</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
